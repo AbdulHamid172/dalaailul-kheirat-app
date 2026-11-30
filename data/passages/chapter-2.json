@@ -1,6 +1,6 @@
 [
   {
-    "id": 11,
+    "id": 1,
     "chapter_id": 2,
     "section_label": "Part 2 — Opening Supplication",
     "title_en": "The Opening Supplication of Part 2",
@@ -9,210 +9,1254 @@
     "sort_order": 1
   },
   {
-    "id": 12,
+    "id": 2,
     "chapter_id": 2,
     "section_label": "Part 2 — Protection",
     "title_en": "The Prayer for Protection",
-    "arabic_text": "اللَّهُمَّ ارْحَمْنِي مِنْ زَمَانِي هَذَا وَإِحْدَاقِ الْفِتَنِ، وَتَطَاوُلِ أَهْلِ الْجُرْأَةِ عَلَيَّ وَاسْتِضْعَافِهِمْ إِيَّايَ. اللَّهُمَّ اجْعَلْنِي مِنْكَ فِي عِيَاذٍ مَنِيعٍ، وَحِرْزٍ حَصِينٍ، مِنْ جَمِيعِ خَلْقِكَ حَتَّى تُبَلِّغَنِي أَجَلِي مُعَافًى.",
-    "translation": "O Allah, have mercy on me in this time from the encirclement of discord, from the oppression of the insolent and their deficiencies and all such ills. O Allah, give me an unassailable refuge in You, an impenetrable protection with You from all of Your creation until I come to a virtuous end.",
+    "arabic_text": "اللَّهُمَّ ارْحَمْنِي مِنْ زَمَانِي هَذَا وَإِحْدَاقِ الْفِتَنِ، وَتَطَاوُلِ أَهْلِ الْجُرْأَةِ عَلَيَّ وَاسْتِضْعَافِهِمْ إِيَّايَ.",
+    "translation": "O Allah, have mercy on me in this time from the encirclement of discord, from the oppression of the insolent and their deficiencies and all such ills.",
     "sort_order": 2
   },
   {
-    "id": 13,
+    "id": 3,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Four-Fold Salawat",
-    "title_en": "The Four-Fold Salawat of Part 2",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَنْ صَلَّى عَلَيْهِ، وَصَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَنْ لَمْ يُصَلِّ عَلَيْهِ، وَصَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ كَمَا تَنْبَغِي الصَّلَاةُ عَلَيْهِ، وَصَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ كَمَا تَجِبُ الصَّلَاةُ عَلَيْهِ.",
-    "translation": "O Allah, bless our master Muhammad and the family of our master Muhammad as many times as those who have asked for blessings upon him. O Allah, bless our master Muhammad and the family of our master Muhammad as many times as those who have not asked for blessings upon him and bless our master Muhammad and the family of our master Muhammad with as much blessings as is fitting for him and bless our master Muhammad and the family of our master Muhammad with as much blessings as is his due.",
+    "section_label": "Part 2 — Protection",
+    "title_en": "The Prayer for Protection",
+    "arabic_text": "اللَّهُمَّ اجْعَلْنِي مِنْكَ فِي عِيَاذٍ مَنِيعٍ، وَحِرْزٍ حَصِينٍ، مِنْ جَمِيعِ خَلْقِكَ حَتَّى تُبَلِّغَنِي أَجَلِي مُعَافًى.",
+    "translation": "O Allah, give me an unassailable refuge in You, an impenetrable protection with You from all of Your creation until I come to a virtuous end.",
     "sort_order": 3
   },
   {
-    "id": 14,
+    "id": 4,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Commanded Salawat",
-    "title_en": "The Commanded Salawat of Part 2",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ كَمَا أَمَرْتَ أَنْ يُصَلَّى عَلَيْهِ، وَصَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ الَّذِي نُورُهُ مِنْ نُورِ الْأَنْوَارِ، وَأَشْرَقَ بِشُعَاعِ سِرِّهِ الْأَسْرَارُ.",
-    "translation": "And bless our master Muhammad and the family of our master Muhammad as You have ordered him to be blessed. And bless our master Muhammad and the family of our master Muhammad whose Light is from the Light of Lights and who with a ray from his Secrets illuminated all Secrets.",
+    "section_label": "Part 2 — The Four-Fold Salawat",
+    "title_en": "The Four-Fold Salawat of Part 2",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَنْ صَلَّى عَلَيْهِ، وَصَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَنْ لَمْ يُصَلِّ عَلَيْهِ، وَصَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ كَمَا تَنْبَغِي الصَّلَاةُ عَلَيْهِ، وَصَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ كَمَا تَجِبُ الصَّلَاةُ عَلَيْهِ، وَصَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ كَمَا أَمَرْتَ أَنْ يُصَلَّى عَلَيْهِ، وَصَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ الَّذِي نُورُهُ مِنْ نُورِ الْأَنْوَارِ، وَأَشْرَقَ بِشُعَاعِ سِرِّهِ الْأَسْرَارُ.",
+    "translation": "O Allah, bless our master Muhammad and the family of our master Muhammad as many times as those who have asked for blessings upon him. O Allah, bless our master Muhammad and the family of our master Muhammad as many times as those who have not asked for blessings upon him and bless our master Muhammad and the family of our master Muhammad with as much blessings as is fitting for him and bless our master Muhammad and the family of our master Muhammad with as much blessings as is his due. And bless our master Muhammad and the family of our master Muhammad as You have ordered him to be blessed. And bless our master Muhammad and the family of our master Muhammad whose Light is from the Light of Lights and who with a ray from his Secrets illuminated all Secrets.",
     "sort_order": 4
   },
   {
-    "id": 15,
+    "id": 5,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Family and Household",
+    "title_en": "The Blessing on the Prophet's Family",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ وَعَلَى أَهْلِ بَيْتِهِ الْأَبْرَارِ أَجْمَعِينَ.",
+    "translation": "O Allah, bless our master Muhammad and the family of our master Muhammad and the People of his House, the righteous, all of them.",
+    "sort_order": 5
+  },
+  {
+    "id": 6,
     "chapter_id": 2,
     "section_label": "Part 2 — The Sea of Lights",
     "title_en": "The Sea of Lights Salawat",
     "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ بَحْرِ أَنْوَارِكَ، وَمَعْدِنِ أَسْرَارِكَ، وَلِسَانِ حُجَّتِكَ، وَعَرُوسِ مَمْلَكَتِكَ، وَإِمَامِ حَضْرَتِكَ، وَخَاتِمِ أَنْبِيَائِكَ، صَلَاةً تَدُومُ بِدَوَامِكَ، وَتَبْقَى بِبَقَائِكَ، صَلَاةً تُرْضِيكَ وَتُرْضِيهِ، وَتَرْضَى بِهَا عَنَّا يَا أَرْحَمَ الرَّاحِمِينَ.",
     "translation": "O Allah, bless our master Muhammad and his family — the Sea of Your Lights, the Mine of Your Secrets, the Tongue of Your Proof, the Bridegroom of Your Kingdom, the Imam of Your Presence, and the Seal of Your Prophets — with blessings that last as long as You last and endure as long as You endure; blessings that please You and please him, and by which You are pleased with us, O Most Merciful of the merciful.",
-    "sort_order": 5
+    "sort_order": 6
+  },
+  {
+    "id": 7,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Sacred Sanctuaries",
+    "title_en": "The Prayer of the Sacred Sanctuaries",
+    "arabic_text": "اللَّهُمَّ رَبَّ الْحِلِّ وَالْحَرَامِ، وَرَبَّ الْمَشْعَرِ الْحَرَامِ، وَرَبَّ الْبَيْتِ الْحَرَامِ، وَرَبَّ الرُّكْنِ وَالْمَقَامِ، أَبْلِغْ لِسَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ مِنَّا السَّلَامَ.",
+    "translation": "O Allah, Lord of the lawful and the unlawful, Lord of the Sacred Landmark, Lord of the Sacred House, Lord of the Corner and the Station — convey from us to our master and patron Muhammad greetings of peace.",
+    "sort_order": 7
+  },
+  {
+    "id": 8,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Master of the First and Last",
+    "title_en": "The Blessing on the Master of the First and Last",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ سَيِّدِ الْأَوَّلِينَ وَالْآخِرِينَ.",
+    "translation": "O Allah, bless our master and patron Muhammad, the master of the first and the last.",
+    "sort_order": 8
+  },
+  {
+    "id": 9,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Blessing at Every Time",
+    "title_en": "The Blessing at Every Time and Hour",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ فِي كُلِّ وَقْتٍ وَحِينٍ.",
+    "translation": "O Allah, bless our master and patron Muhammad at every time and hour.",
+    "sort_order": 9
+  },
+  {
+    "id": 10,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Highest Assembly",
+    "title_en": "The Blessing in the Highest Assembly",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ فِي الْمَلَإِ الْأَعْلَى إِلَى يَوْمِ الدِّينِ.",
+    "translation": "O Allah, bless our master and patron Muhammad in the Highest Assembly until the Day of Judgement.",
+    "sort_order": 10
+  },
+  {
+    "id": 11,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Inheritor of the Earth",
+    "title_en": "The Blessing Until the Earth is Inherited",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ حَتَّى تَرِثَ الْأَرْضَ وَمَنْ عَلَيْهَا وَأَنْتَ خَيْرُ الْوَارِثِينَ.",
+    "translation": "O Allah, bless our master and patron Muhammad until the earth is inherited and all who are upon it, and You are the best of inheritors.",
+    "sort_order": 11
+  },
+  {
+    "id": 12,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Unlettered Prophet",
+    "title_en": "The Blessing on the Unlettered Prophet Like Abraham",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى سَيِّدِنَا إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، وَبَارِكْ عَلَى سَيِّدِنَا مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ كَمَا بَارَكْتَ عَلَى سَيِّدِنَا إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ.",
+    "translation": "O Allah, bless our master Muhammad, the Unlettered Prophet, and the family of our master Muhammad, just as You blessed our master Abraham. For You are the Praiseworthy, the Mighty. And sanctify our master Muhammad, the Unlettered Prophet, just as You sanctified our master Abraham. For You are the Praiseworthy, the Mighty.",
+    "sort_order": 12
+  },
+  {
+    "id": 13,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Eternal Blessing",
+    "title_en": "The Eternal Blessing of Part 2",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَا أَحَاطَ بِهِ عِلْمُكَ، وَجَرَى بِهِ قَلَمُكَ، وَسَبَقَتْ بِهِ مَشِيئَتُكَ، وَصَلَّتْ عَلَيْهِ مَلَائِكَتُكَ، صَلَاةً دَائِمَةً بِدَوَامِكَ، بَاقِيَةً بِفَضْلِكَ وَإِحْسَانِكَ، إِلَى أَبَدِ الْآبِدِينَ، أَبَدًا لَا نِهَايَةَ لِأَبَدِيَّتِهَا، وَلَا فَنَاءَ لِدَيْمُومِيَّتِهَا.",
+    "translation": "O Allah, bless our master Muhammad and the family of our master Muhammad equal to what Your knowledge encompasses, what Your pen has written, what Your will has foreordained, and what Your angels have blessed upon him — blessings that are eternal in Your eternity and enduring by Your grace and beneficence, for ever and ever, with no end to their eternity and no cessation to their perpetuity.",
+    "sort_order": 13
+  },
+  {
+    "id": 14,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Eternal Blessing",
+    "title_en": "The Eternal Blessing of Part 2",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَا أَحَاطَ بِهِ عِلْمُكَ، وَأَحْصَاهُ كِتَابُكَ، وَشَهِدَتْ بِهِ مَلَائِكَتُكَ، وَارْضَ عَنْ أَصْحَابِهِ، وَارْحَمْ أُمَّتَهُ إِنَّكَ حَمِيدٌ مَّجِيدٌ.",
+    "translation": "O Allah, bless our master Muhammad and the family of our master Muhammad equal to what Your knowledge encompasses and what Your Book has enumerated and what Your angels have witnessed, and be pleased with his Companions and have mercy on his nation, for You are the Praiseworthy, the Mighty.",
+    "sort_order": 14
+  },
+  {
+    "id": 15,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Comprehensive Salawat",
+    "title_en": "The Comprehensive Salawat of Part 2",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ وَعَلَى جَمِيعِ أَصْحَابِ سَيِّدِنَا مُحَمَّدٍ.",
+    "translation": "O Allah, bless our master Muhammad and the family of our master Muhammad and all the Companions of our master Muhammad.",
+    "sort_order": 15
   },
   {
     "id": 16,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Sacred Sanctuaries",
-    "title_en": "The Prayer of the Sacred Sanctuaries",
-    "arabic_text": "اللَّهُمَّ رَبَّ الْحِلِّ وَالْحَرَامِ، وَرَبَّ الْمَشْعَرِ الْحَرَامِ، وَرَبَّ الْبَيْتِ الْحَرَامِ، وَرَبَّ الرُّكْنِ وَالْمَقَامِ، أَبْلِغْ لِسَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ مِنَّا السَّلَامَ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا، وَمَوْلَانَا مُحَمَّدٍ سَيِّدِ الْأَوَّلِينَ وَالْآخِرِينَ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ فِي كُلِّ وَقْتٍ وَحِينٍ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ فِي الْمَلَإِ الْأَعْلَى إِلَى يَوْمِ الدِّينِ.",
-    "translation": "O Allah, Lord of the lawful and the unlawful, Lord of the Sacred Landmark, Lord of the Sacred House, Lord of the Corner and the Station — convey from us to our master and patron Muhammad greetings of peace. O Allah, bless our master and patron Muhammad, the master of the first and the last. O Allah, bless our master and patron Muhammad at every time and hour. O Allah, bless our master and patron Muhammad in the Highest Assembly until the Day of Judgement.",
-    "sort_order": 6
+    "section_label": "Part 2 — The Comprehensive Salawat",
+    "title_en": "The Comprehensive Salawat of Part 2",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى سَيِّدِنَا إِبْرَاهِيمَ، وَبَارِكْ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى سَيِّدِنَا إِبْرَاهِيمَ وَعَلَى آلِ سَيِّدِنَا إِبْرَاهِيمَ فِي الْعَالَمِينَ إِنَّكَ حَمِيدٌ مَّجِيدٌ.",
+    "translation": "O Allah, bless our master Muhammad and the family of our master Muhammad just as You blessed our master Abraham and bless our master Muhammad and the family of our master Muhammad just as You blessed our master Abraham in all the worlds for You are the Praiseworthy, the Mighty.",
+    "sort_order": 16
   },
   {
     "id": 17,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Eternal Blessing",
-    "title_en": "The Eternal Blessing of Part 2",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَا أَحَاطَ بِهِ عِلْمُكَ، وَجَرَى بِهِ قَلَمُكَ، وَسَبَقَتْ بِهِ مَشِيئَتُكَ، وَصَلَّتْ عَلَيْهِ مَلَائِكَتُكَ، صَلَاةً دَائِمَةً بِدَوَامِكَ، بَاقِيَةً بِفَضْلِكَ وَإِحْسَانِكَ، إِلَى أَبَدِ الْآبِدِينَ، أَبَدًا لَا نِهَايَةَ لِأَبَدِيَّتِهَا، وَلَا فَنَاءَ لِدَيْمُومِيَّتِهَا. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مَحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَا أَحَاطَ بِهِ عِلْمَكَ، وَأَخْصَاهُ كِتَابُكَ، وَشَهَدَتْ بِهِ مَلَائِكَتُكَ، وَارْضَ عَنْ أَصْحَابِهِ، وَارْحَمْ أُمَّتَهُ إِنَّكَ حَمِيدٌ مَّجِيدٌ.",
-    "translation": "O Allah, bless our master Muhammad and the family of our master Muhammad equal to what Your knowledge encompasses, what Your pen has written, what Your will has foreordained, and what Your angels have blessed upon him — blessings that are eternal in Your eternity and enduring by Your grace and beneficence, for ever and ever, with no end to their eternity and no cessation to their perpetuity. O Allah, bless our master Muhammad and the family of our master Muhammad equal to what Your knowledge encompasses and what Your Book has enumerated and what Your angels have witnessed, and be pleased with his Companions and have mercy on his nation, for You are the Praiseworthy, the Mighty.",
-    "sort_order": 7
+    "section_label": "Part 2 — The Humble Supplication",
+    "title_en": "The Supplication of Humility and Love",
+    "arabic_text": "اللَّهُمَّ بِحُشُوعِ الْقَلْبِ عِندَ السُّجُودِ، لَكَ يَا سَيِّدِي بِغَيْرِ جُحُودٍ، وَبِكَ يَا اللَّهُ يَا جَلِيلُ فَلَا شَيْءَ يُدَانِيكَ فِي غَلِيظِ الْعُهُودِ، وَبِكُرْسِيَّكَ الْمُكَلَّلِ بِالنُّورِ إِلَى عَرْشِكَ الْعَظِيمِ الْمَجِيدِ، وَبِمَا كَانَ تَحْتَ عَرْشِكَ حَقًّا، قَبْلَ أَنْ تَخْلُقَ السَّمَاوَاتِ وَصَوْتَ الرُّعُودِ، ذَاكَ إِذْ كُنْتَ مِثْلَ مَا لَمْ تَزَلْ قَطُّ إِلَهًا عُرِفْتَ بِالتَّوْحِيدِ، فَاجْعَلْنَا مِنَ الْمُحْبُوبِينَ الْمُقَرَّبِينَ الْعَارِفِينَ الْعَاشِقِينَ لَكَ يَا اللَّهُ يَا اللَّهُ يَا اللَّهُ يَا اللَّهُ يَا اللَّهُ يَا اللَّهُ يَا اللَّهُ يَا اللَّهُ يَا وَدُودُ.",
+    "translation": "O Allah, with heart humbled in prostration before You, You my Lord, with no unbelief, and for Your sake, O Allah, O Sublime. Nothing can match You in inviolable promises. And for the sake of Your Footstool adorned with light as far as Your Mighty and Powerful Throne. And for the sake of that which lay beneath Your Throne truly before You created the Heavens and the sound of Your thunder. And since You are infinite, a deity to be known only through Unity, then count me among Your Lovers, Your Beloved ones, Your Near ones, Your Knowers and Your Desires, O Allah. O Allah, O Allah, O Allah, O Allah, O Allah, O Allah, O Allah, O Bestower of Love.",
+    "sort_order": 17
   },
   {
     "id": 18,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Comprehensive Salawat",
-    "title_en": "The Comprehensive Salawat of Part 2",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ وَعَلَى جَمِيعِ أَصْحَابِ سَيِّدِنَا مُحَمَّدٍ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى سَيِّدِنَا إِبْرَاهِيمَ، وَبَارِكْ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى سَيِّدِنَا إِبْرَاهِيمَ وَعَلَى آلِ سَيِّدِنَا إِبْرَاهِيمَ فِي الْعَالَمِينَ إِنَّكَ حَمِيدٌ مَّجِيدٌ.",
-    "translation": "O Allah, bless our master Muhammad and the family of our master Muhammad and all the Companions of our master Muhammad. O Allah, bless our master Muhammad and the family of our master Muhammad just as You blessed our master Abraham and bless our master Muhammad and the family of our master Muhammad just as You blessed our master Abraham in all the worlds for You are the Praiseworthy, the Mighty.",
-    "sort_order": 8
+    "section_label": "Part 2 — The Measured Blessings",
+    "title_en": "The Measured Blessings of Part 2",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَا أَحَاطَ بِهِ عِلْمُكَ.",
+    "translation": "O Allah, bless our Lord and our patron Muhammad, and the family of our master Muhammad, in a number equal to all that Your knowledge encompasses.",
+    "sort_order": 18
   },
   {
     "id": 19,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Humble Supplication",
-    "title_en": "The Supplication of Humility and Love",
-    "arabic_text": "اللَّهُمَّ بِحُشُوعِ الْقَلْبِ عِندَ السُّجُودِ، لَكَ يَا سَيِّدِي بِغَيْرِ جُحُودٍ، وَبِكَ يَا اللَّهُ يَا جَلِيلُ فَلَا شَيْءَ يُدَانِيكَ فِي غَلِيظِ الْعُهُودِ، وَبِكُرْسِيَّكَ الْمُكَلَّلِ بِالنُّورِ إِلَى عَرْشِكَ الْعَظِيمِ الْمَجِيدِ، وَبِمَا كَانَ تَحْتَ عَرْشِكَ حَقًّا، قَبْلَ أَنْ تَخْلُقَ السَّمَاوَاتِ وَصَوْتَ الرُّعُودِ، ذَاكَ إِذْ كُنْتَ مِثْلَ مَا لَمْ تَزَلْ قَطُّ إِلَهًا عُرِفْتَ بِالتَّوْحِيدِ، فَاجْعَلْنَا مِنَ الْمُحْبُوبِينَ الْمُقَرَّبِينَ الْعَارِفِينَ الْعَاشِقِينَ لَكَ يَا اللَّهُ يَا اللَّهُ يَا اللَّهُ يَا اللَّهَ يَا اللَّهُ يَا اللَّهُ يَا اللَّهَ يَا اللَّهُ يَا وَدُودُ.",
-    "translation": "O Allah, with heart humbled in prostration before You, You my Lord, with no unbelief, and for Your sake, O Allah, O Sublime. Nothing can match You in inviolable promises. And for the sake of Your Footstool adorned with light as far as Your Mighty and Powerful Throne. And for the sake of that which lay beneath Your Throne truly before You created the Heavens and the sound of Your thunder. And since You are infinite, a deity to be known only through Unity, then count me among Your Lovers, Your Beloved ones, Your Near ones, Your Knowers and Your Desires, O Allah. O Allah, O Allah, O Allah, O Allah, O Allah, O Allah, O Allah, O Bestower of Love.",
-    "sort_order": 9
+    "section_label": "Part 2 — The Measured Blessings",
+    "title_en": "The Measured Blessings of Part 2",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا أَحْصَاهُ كِتَابُكَ.",
+    "translation": "O Allah, bless our lord and master Muhammad as much as Your Book has encompassed.",
+    "sort_order": 19
   },
   {
     "id": 20,
     "chapter_id": 2,
     "section_label": "Part 2 — The Measured Blessings",
     "title_en": "The Measured Blessings of Part 2",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَا أَحَاطَ بِهِ عِلْمُكَ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا أَحْصَاهُ كِتَابُكَ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا نَفَدَتْ بِهِ قُدْرَتُكَ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا خَصَّصَتْهُ إِرَادَتْكَ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا تَوَجَّهَ إِلَيْهِ أَمْرُكَ وَتَهْيُكَ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا وَسِعَهُ سَمْعُكَ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا أَحَاطَ بِهِ بِصَرْكَ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا ذَكَرَهُ الدَّاكِرُونَ.",
-    "translation": "O Allah, bless our Lord and our patron Muhammad, and the family of our master Muhammad, in a number equal to all that Your knowledge encompasses. O Allah, bless our lord and master Muhammad as much as Your Book has encompassed. O Allah, bless our lord and master Muhammad as much that would exhaust Your powers by doing so. O Allah, bless our lord and master Muhammad as much as he is distinguished by your will. O Allah, bless our lord and master Muhammad as much as he is crowned by Your command and Your prohibition. O Allah, bless our lord and master Muhammad as much as all that is within range of Your Hearing. O Allah, bless our lord and master Muhammad as much as all that is encompassed by Your Vision. O Allah, bless our lord and master Muhammad as many times as those who remember him do so.",
-    "sort_order": 10
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا نَفَدَتْ بِهِ قُدْرَتُكَ.",
+    "translation": "O Allah, bless our lord and master Muhammad as much that would exhaust Your powers by doing so.",
+    "sort_order": 20
   },
   {
     "id": 21,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Cosmic Count",
-    "title_en": "The Blessing of the Cosmic Count",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا غَفَلَ عَنْ ذِكْرِهِ الْغَافِلُونَ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ قَطْرِ الْأَمْطَارِ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ أَوْرَاقِ الْأَشْجَارِ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ دَوَابِ الْقِفَارِ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ دَوَابِ الْبِحَارِ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مِيَاهِ الْبِحَارِ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا أَظْلَمَ عَلَيْهِ اللَّيْلُ وَأَضَاءَ عَلَيْهِ النَّهَارُ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ بِالْغُدُوِّ وَالْأَصَالِ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ الرِّمَالِ.",
-    "translation": "O Allah, bless our lord and master Muhammad as many times as those who neglect to remember him do so. O Allah, bless our lord and master Muhammad as many times as there are drops of rain. O Allah, bless our lord and master Muhammad as many times as there are leaves on the trees. O Allah, bless our lord and master Muhammad as many times as there are beasts of the dessert. O Allah, bless our lord and master Muhammad as many times as there are creatures in the sea. O Allah, bless our lord and master Muhammad as much as all there is water in the sea. O Allah, bless our lord and master Muhammad as much as all that the night has covered and the day has illuminated. O Allah, bless our lord and master Muhammad by morning and by the evening. O Allah, bless our lord and master Muhammad as many times as there are grains of sand.",
-    "sort_order": 11
+    "section_label": "Part 2 — The Measured Blessings",
+    "title_en": "The Measured Blessings of Part 2",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا خَصَّصَتْهُ إِرَادَتُكَ.",
+    "translation": "O Allah, bless our lord and master Muhammad as much as he is distinguished by your will.",
+    "sort_order": 21
   },
   {
     "id": 22,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Fullness of Creation",
-    "title_en": "The Blessing of the Fullness of Creation",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ الْبَسَاءِ وَالرِّجَالِ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ رِضَاءَ نَفْسِكَ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ مِدَادَ كَلِمَاتِكَ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ مِلْءَ سَمَاوَاتِكَ وَأَرْضِكَ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ زِنَةً عَرْشِكَ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَخْلُوقَاتِكَ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ أَفْضَلَ صَلَوَاتِكَ.",
-    "translation": "O Allah, bless our lord and master Muhammad as many times as there are men and women. O Allah, bless our lord and master Muhammad as much as pleases You. O Allah, bless our lord and master Muhammad as much as the ink of Your words. O Allah, bless our lord and master Muhammad to the fullness of Your heavens and Your earth. O Allah, bless our lord and master Muhammad in the decoration of Your Throne. O Allah, bless our lord and master Muhammad as many times as there are created beings. O Allah, bless our lord and master Muhammad with the very best of Your blessings.",
-    "sort_order": 12
+    "section_label": "Part 2 — The Measured Blessings",
+    "title_en": "The Measured Blessings of Part 2",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا تَوَجَّهَ إِلَيْهِ أَمْرُكَ وَنَهْيُكَ.",
+    "translation": "O Allah, bless our lord and master Muhammad as much as he is crowned by Your command and Your prohibition.",
+    "sort_order": 22
   },
   {
     "id": 23,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Prophet of Mercy",
-    "title_en": "The Blessing on the Prophet of Mercy and Intercession",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى نَبِيِّ الرَّحْمَةِ. اللَّهُمَّ صَلِّ عَلَى شَفِيعِ الْأُمَّةِ. اللَّهُمَّ صَلِّ عَلَى كَاشِفِ الْغُمَّةِ. اللَّهُمَّ صَلِّ عَلَى مُجْلِي الظُّلْمَةِ. اللَّهُمَّ صَلِّ عَلَى مُولِي التَّعْمَةِ. اللَّهُمَّ صَلِّ عَلَى مُؤْتِي الرَّحْمَةِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْحَوْضِ الْمَوْرُودِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْمَقَامِ الْمَحْمُودِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ اللِّوَاءِ الْمَعْقُودِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْمَكَانِ الْمَشْهُودِ. اللَّهُمَّ صَلِّ عَلَى الْمَوْصُوفِ بِالْكَرَمِ وَالْجُودِ. اللَّهُمَّ صَلِّ عَلَى مَنْ هُوَ فِي السَّمَاءِ سَيِّدُنَا مَحْمُودٌ، وَفِي الْأَرْضِ سَيِّدُنَا مُحَمَّدٌ.",
-    "translation": "O Allah, bless the Prophet of Mercy. O Allah, bless the Intercessor of his nation. O Allah, bless the Remover of grief. O Allah, bless the Clarifier of darkness. O Allah, bless the Master of Happiness. O Allah, bless the Granter of mercy. O Allah, bless the Owner of the Sacred Pool. O Allah, bless the Owner of the Most Praised Station. O Allah, bless the Owner of the Flag. O Allah, bless the Owner of the site of Witnessing. O Allah, bless the One dressed in nobility and generosity. O Allah, bless the One called Mahmud in the Heaven and Muhammad on the earth.",
-    "sort_order": 13
+    "section_label": "Part 2 — The Measured Blessings",
+    "title_en": "The Measured Blessings of Part 2",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا وَسِعَهُ سَمْعُكَ.",
+    "translation": "O Allah, bless our lord and master Muhammad as much as all that is within range of Your Hearing.",
+    "sort_order": 23
   },
   {
     "id": 24,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Signs of the Prophet",
-    "title_en": "The Blessing on the Signs and Marks of the Prophet",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الشَّامَةِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْعَلَامَةِ. اللَّهُمَّ صَلِّ عَلَى الْمَوْصُوفِ بِالْكَرَامَةِ. اللَّهُمَّ صَلِّ عَلَى الْمَخْصُوصِ بِالزَّعَامَةِ. اللَّهُمَّ صَلِّ عَلَى مَنْ كَانَ تُظْلُهُ الْغَمَامَةُ. اللَّهُمَّ صَلِّ عَلَى مَنْ كَانَ يَرَى مَنْ خَلْفَهُ كَمَا يَرَى مَنْ أَمَامَهُ. اللَّهُمَّ صَلِّ عَلَى الشَّفِيعِ الْمُشَفَّعِ يَوْمَ الْقِيَامَةِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الضَّرَاعَةِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الشَّفَاعَةِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْوَسِيلَةِ.",
-    "translation": "O Allah, bless the Possessor of the mole. O Allah, bless the Possessor of the distinguishing mark. O Allah, bless the One dressed in miracles. O Allah, bless the One with special leadership. O Allah, bless the One shaded by the clouds. O Allah, bless the One who can see equally from behind him as before him. O Allah, bless the One whose intercession is accepted on the Day of Resurrection. O Allah, bless the Possessor of humility. O Allah, bless the Possessor of Intercession. O Allah, bless the Possessor of the Closest Access.",
-    "sort_order": 14
+    "section_label": "Part 2 — The Measured Blessings",
+    "title_en": "The Measured Blessings of Part 2",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا أَحَاطَ بِهِ بَصَرُكَ.",
+    "translation": "O Allah, bless our lord and master Muhammad as much as all that is encompassed by Your Vision.",
+    "sort_order": 24
   },
   {
     "id": 25,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Possessor of Pre-Eminence",
-    "title_en": "The Blessing on the Possessor of Pre-Eminence",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْفَضِيلَةِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الدَّرَجَةِ الرَّفِيعَةِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْهِرَاوَةِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ النَّعْلَيْنِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْحُجَّةِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْبُرْهَانِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ السُّلْطَانِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ التَّاجِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْمِعْرَاجِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْقَضِيبِ.",
-    "translation": "O Allah, bless the Possessor of Pre-eminence. O Allah, bless the Possessor of the Lofty Rank. O Allah, bless the Owner of the stalwart staff. O Allah, bless the Owner of the sandals. O Allah, bless the Possessor of sound argument. O Allah, bless the Possessor of convincing reason. O Allah, bless the Possessor of authority. O Allah, bless the Owner of the turban. O Allah, bless the Master of the night journey. O Allah, bless the Owner of the sceptre.",
-    "sort_order": 15
+    "section_label": "Part 2 — The Cosmic Count",
+    "title_en": "The Blessing of the Cosmic Count",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا ذَكَرَهُ الذَّاكِرُونَ.",
+    "translation": "O Allah, bless our lord and master Muhammad as many times as those who remember him do so.",
+    "sort_order": 25
   },
   {
     "id": 26,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Noble Rider",
-    "title_en": "The Blessing on the Rider of the Burāq",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى رَاكِبِ النَّجِيبِ. اللَّهُمَّ صَلِّ عَلَى رَاكِبِ الْبُرَاقِ. اللَّهُمَّ صَلِّ عَلَى مُخْتَرِقِ السَّبْعِ الطِّبَاقِ. اللَّهُمَّ صَلِّ عَلَى الشَّفِيعِ فِي جَمِيعِ الْأَنَامِ. اللَّهُمَّ صَلِّ عَلَى مَنْ سَبَّحَ فِي كَفَهِ الطَّعَامِ. اللَّهُمَّ صَلِّ عَلَى مَنْ بَكَى إِلَيْهِ الْجِدْعُ وَ حَنَّ لِفِرَاقِهِ. اللَّهُمَّ صَلِّ عَلَى مَنْ تَوَكَّلَ بِهِ طَيْرُ الْفَلَاةِ. اللَّهُمَّ صَلِّ عَلَى مَنْ سَبَّحَتُ فِي كَفَهِ الْحَصَاةِ. اللَّهُمَّ صَلِّ عَلَى مَنْ تَشَفَّعَ إِلَيْهِ الظَّبِيُّ بِأَفْصَحِ كَلَامِ.",
-    "translation": "O Allah, bless the Noble Rider. O Allah, bless the Rider of Buraq. O Allah, bless the One who traversed the seven heavens. O Allah, bless the Intercession for all creatures. O Allah, bless the One for who held food in his hand which glorified Allah. O Allah, bless the One for whom a palm trunk wept and sighed at its separation from him. O Allah, bless the One whose mediation was sought by the birds of the desert. O Allah, bless the One who held stones in his hand which glorified Allah. O Allah, bless the One for whose intercession was sought by the gazelles and whose request was made in human speech.",
-    "sort_order": 16
+    "section_label": "Part 2 — The Cosmic Count",
+    "title_en": "The Blessing of the Cosmic Count",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا غَفَلَ عَنْ ذِكْرِهِ الْغَافِلُونَ.",
+    "translation": "O Allah, bless our lord and master Muhammad as many times as those who neglect to remember him do so.",
+    "sort_order": 26
   },
   {
     "id": 27,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Miracles of the Prophet",
-    "title_en": "The Blessing on the Miracles of the Prophet",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ كَلَّمَهُ الضَّبُّ فِي مَجْلِسِهِ مَعَ أَصْحَابِهِ الْأَعْلَامِ. اللَّهُمَّ صَلِّ عَلَى الْبَشِيرِ النَّذِيرِ. اللَّهُمَّ صَلِّ عَلَى السِّرَاجِ الْمُنِيرِ. اللَّهُمَّ صَلِّ عَلَى مَنْ شَكَا إِلَيْهِ الْبَعِيرُ. اللَّهُمَّ صَلِّ عَلَى مَنْ تَفَجَّرَ مِنْ بَيْنِ أَصَابِهِ الْمَاءُ النَّمِيرُ. اللَّهُمَّ صَلِّ عَلَى الطَّاهِرِ الْمُطَهَّرِ. اللَّهُمَّ صَلِّ عَلَى نُورِ الْأَنْوَارِ. اللَّهُمَّ صَلِّ عَلَى مَنْ انْشَقَّ لَهُ الْقَمَرُ. اللَّهُمَّ صَلِّ عَلَى الطَّيِّبِ الْمُطَيِّبِ. اللَّهُمَّ صَلِّ عَلَى الرَّسُولِ الْمُقَرَّبِ.",
-    "translation": "O Allah, bless the One to whom a lizard spoke at an open gathering of the most learned Companions. O Allah, bless the Bearer of glad tidings and the Warner. O Allah, bless the Brilliant Lamp. O Allah, bless the One to whom a camel made its complaint. O Allah, bless the One for whom sparking water burst forth from his fingertips. O Allah, bless the Pure one, the Purifier. O Allah, bless the Lights of Lights. O Allah, bless the One for whom the moon was split open. O Allah, bless the One who was good and did good. O Allah, bless the Messenger close to Allah.",
-    "sort_order": 17
+    "section_label": "Part 2 — The Cosmic Count",
+    "title_en": "The Blessing of the Cosmic Count",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ قَطْرِ الْأَمْطَارِ.",
+    "translation": "O Allah, bless our lord and master Muhammad as many times as there are drops of rain.",
+    "sort_order": 27
   },
   {
     "id": 28,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Dawn and the Star",
-    "title_en": "The Blessing on the Breaking Dawn and Shining Star",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الْفَجْرِ السَّاطِعِ. اللَّهُمَّ صَلِّ عَلَى النَّجْمِ الثَّاقِبِ. اللَّهُمَّ صَلِّ عَلَى الْعُرْوَةِ الْوُثْقَى. اللَّهُمَّ صَلِّ عَلَى نَذِيرِ أَهْلِ الْأَرْضِ. اللَّهُمَّ صَلِّ عَلَى الشَّفِيعِ يَوْمَ الْعَرْضِ. اللَّهُمَّ صَلِّ عَلَى السَّاقِي لِلنَّاسِ مِنَ الْحَوْضِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ لِوَاءِ الْحَمْدِ. اللَّهُمَّ صَلِّ عَلَى الْمُشَمِّرِ عَنْ سَاعِدِ الْجِدِّ. اللَّهُمَّ صَلِّ عَلَى الْمُسْتَعْمِلِ فِي مَرْضَاتِكَ غَيَايَةَ الْجُهْدِ. اللَّهُمَّ صَلِّ عَلَى النَّبِيِّ الْخَاتِمِ.",
-    "translation": "O Allah, bless the Breaking Dawn. O Allah, bless the Shining Star. O Allah, bless the Trusty Handhold. O Allah, bless the Warner of the folk of the earth. O Allah, bless the Intercessor of the Day of Petition. O Allah, bless the One who will give people to drink from the Sacred Pool. O Allah, bless the Owner of the Flag of praise. O Allah, bless the One who was ever ready for Your service. O Allah, bless the One who strove his utmost for Your Pleasure. O Allah, bless the Prophet, the Seal.",
-    "sort_order": 18
+    "section_label": "Part 2 — The Cosmic Count",
+    "title_en": "The Blessing of the Cosmic Count",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ أَوْرَاقِ الْأَشْجَارِ.",
+    "translation": "O Allah, bless our lord and master Muhammad as many times as there are leaves on the trees.",
+    "sort_order": 28
   },
   {
     "id": 29,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Chosen and Upright",
-    "title_en": "The Blessing on the Chosen and Upright Messenger",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الرَّسُولِ الْخَاتِمِ. اللَّهُمَّ صَلِّ عَلَى الْمُصْطَفَى الْقَائِمِ. اللَّهُمَّ صَلِّ عَلَى رَسُولِكَ سَيِّدِنَا أَبِي الْقَاسِمِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْآيَاتِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الدَّلَالَاتِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْإِشَارَاتِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْكَرَامَاتِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْعَلَامَاتِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْبَيِّنَاتِ. اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْمُعْجِزَاتِ.",
-    "translation": "O Allah, bless Your Messenger, the Seal. O Allah, bless the Chosen one the Upright one. O Allah, bless the Messenger, father of Qasim. O Allah, bless the Possessor of signs. O Allah, bless the Possessor of portents. O Allah, bless the Possessor of indicators. O Allah, bless the Possessor of miracles. O Allah, bless the Possessor of marks. O Allah, bless the Possessor of proofs. O Allah, bless the Possessor of marvels.",
-    "sort_order": 19
+    "section_label": "Part 2 — The Cosmic Count",
+    "title_en": "The Blessing of the Cosmic Count",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ دَوَابِّ الْقِفَارِ.",
+    "translation": "O Allah, bless our lord and master Muhammad as many times as there are beasts of the dessert.",
+    "sort_order": 29
   },
   {
     "id": 30,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Miraculous Events",
-    "title_en": "The Blessing on the Wondrous Events",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ خَوَارِقِ الْعَادَاتِ. اللَّهُمَّ صَلِّ عَلَى مَنْ سَلَّمَتْ عَلَيْهِ الْأَحْجَارُ. اللَّهُمَّ صَلِّ عَلَى مَنْ سَجَدَتْ بَيْنَ يَدَيْهِ الْأَشْجَارُ. اللَّهُمَّ صَلِّ عَلَى مَنْ تَفَتَّقَتْ مِنْ نُورِهِ الْأَزْهَارُ. اللَّهُمَّ صَلِّ عَلَى مَنْ طَابَتْ بِبَرَكَتِهِ الثِّمَارُ. اللَّهُمَّ صَلِّ عَلَى مَنْ اخْضَرَتْ مِنْ بِقَيَّةٍ وَضُوئِهِ الْأَشْجَارُ. اللَّهُمَّ صَلِّ عَلَى مَنْ فَاضَتْ مِنْ نُورِهِ جَمِيعُ الْأَنْوَارِ. اللَّهُمَّ صَلِّ عَلَى مَنْ بِالصَّلَاةِ عَلَيْهِ تُحَطُّ الْأَوْزَارُ. اللَّهُمَّ صَلِّ عَلَى مَنْ بِالصَّلَاةِ عَلَيْهِ تُنَالُ مَنَازِلُ الْأَبْرَارِ. اللَّهُمَّ صَلِّ عَلَى مَنْ بِالصَّلَاةِ عَلَيْهِ يُرْحَمُ الْكِبَارُ وَالصِّغَارُ.",
-    "translation": "O Allah, bless the Possessor of wondrous events. O Allah, bless the One who was greeted by rocks. O Allah, bless the One before whom trees prostrated. O Allah, bless the One from whose light blossom unfolds. O Allah, bless the One from whose blessings fruit ripens. O Allah, bless the One from whose leftover ablution water trees become green. O Allah, bless the One whose light engulfs all other lights. O Allah, bless the One, the request for blessings upon whom lightens our every load. O Allah, bless the One, the request for blessings upon whom attains the ranks of the righteous. O Allah, bless the One, the request for blessings upon whom grants mercy to young and old.",
-    "sort_order": 20
+    "section_label": "Part 2 — The Cosmic Count",
+    "title_en": "The Blessing of the Cosmic Count",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ دَوَابِّ الْبِحَارِ.",
+    "translation": "O Allah, bless our lord and master Muhammad as many times as there are creatures in the sea.",
+    "sort_order": 30
   },
   {
     "id": 31,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Mercy of the Two Abodes",
-    "title_en": "The Blessing for the Two Abodes",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ بِالصَّلَاةِ عَلَيْهِ تَنَتَعَمُ فِي هَذِهِ الدَّارِ وَفِي تِلْكَ الدَّارِ. اللَّهُمَّ صَلِّ عَلَى مَنَ بِالصَّلَاةِ عَلَيْهِ تُنَالُ رَحْمَةُ العَزِيزِ الْغَفَارِ. اللَّهُمَّ صَلِّ عَلَى الْمَنْصُورِ الْمُوَيَّدِ. اللَّهُمَّ صَلِّ عَلَى الْمُخْتَارِ الْمُجَمَّدِ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ. اللَّهُمَّ صَلِّ عَلَى مَنْ كَانَ إِذَا مَشَى فِي الْبَرِّ الْأَقْفَرِ تَعَلَّقَتِ الْوُحُوشُ بِأَذْيَالِهِ. اللَّهُمَّ صَلِّ عَلَى آلِهِ وَصَحْبِهِ وَسَلِّمْ تَسْلِيمًا كَثِيرًا، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.",
-    "translation": "O Allah, bless the One, the request for blessings upon whom brings favour to this house and that house. O Allah, bless the One, the request for blessings upon whom brings mercy from the Almighty, the Forgiving. O Allah, bless the Victorious one, the Confirmer. O Allah, bless the Chosen one, the Extolled. O Allah, bless our Master and our Patron Muhammad. O Allah, bless the One when he walked in the desert wild creatures would cling to the hem of his cloak. O Allah, bless and grant abundant peace to him and his family and Companions, and praise be to Allah, Lord of all the worlds.",
-    "sort_order": 21
+    "section_label": "Part 2 — The Cosmic Count",
+    "title_en": "The Blessing of the Cosmic Count",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مِيَاهِ الْبِحَارِ.",
+    "translation": "O Allah, bless our lord and master Muhammad as much as all there is water in the sea.",
+    "sort_order": 31
   },
   {
     "id": 32,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Second Quarter",
-    "title_en": "The Beginning of the Second Quarter",
-    "arabic_text": "الْحَمْدُ لِلَّهِ عَلَى حِلْمِهِ بَعْدَ عِلْمِهِ، وَعَلَى عَفْوِهِ بَعْدَ قُدْرَتِهِ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْفَقْرِ إِلَّا إِلَيْكَ، وَمِنَ الدُّلِّ إِلَّا لَكَ، وَمِنَ الْخَوْفِ إِلَّا مِنْكَ، وَأَعُوذُ بِكَ أَنْ أَقُولَ زُورًا، أَوْ أَغْشَى فُجُورًا، أَوْ أَكُونَ بِكَ مَغْرُورًا، وَأَعُوذُ بِكَ مِنْ شَمَاتَةِ الْأَعْدَاءِ، وَعُضَالِ الدَّاءِ، وَخَيْبَةِ الرَّجَاءِ، وَزَوَالِ النِّعْمَةِ، وَفُجَاءَةِ النِّقْمَةِ.",
-    "translation": "Praise be to Allah for His forbearance in spite of His knowledge and His clemency in spite of His power. O Allah, I seek refuge in You from all thought which is not directed towards You. And from all humility which is not for You and from all fear which is not fear of You. And I seek refuge in You from telling lies. Or from being dishonest and immoral. Or that I be proud in front of You. And I seek refuge in You from gloating over my enemies, from disease, malady and despair, from the waning of favour and from sudden catastrophes.",
-    "sort_order": 22
+    "section_label": "Part 2 — The Cosmic Count",
+    "title_en": "The Blessing of the Cosmic Count",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَا أَظْلَمَ عَلَيْهِ اللَّيْلُ وَأَضَاءَ عَلَيْهِ النَّهَارُ.",
+    "translation": "O Allah, bless our lord and master Muhammad as much as all that the night has covered and the day has illuminated.",
+    "sort_order": 32
   },
   {
     "id": 33,
     "chapter_id": 2,
-    "section_label": "Part 2 — The Reward of the Prophet",
-    "title_en": "The Prayer for the Prophet's Reward (3x)",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَسَلِّمْ عَلَيْهِ، وَاجْرِهِ عَنَّا مَا هُوَ أَهْلُهُ حَبِيبُكَ (3) اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا إِبْرَاهِيمَ وَسَلِّمْ عَلَيْهِ، وَاجْرِهِ عَنَّا مَا هُوَ أَهْلُهُ خَلِيلُكَ (3)",
-    "translation": "O Allah, bless our master Muhammad and grant him peace and reward him as much as he deserves, and he is Your Beloved. (three times) O Allah, bless our master Abraham and grant him peace and reward him as much as he deserves and he is Your Friend. (three times)",
-    "sort_order": 23
+    "section_label": "Part 2 — The Cosmic Count",
+    "title_en": "The Blessing of the Cosmic Count",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ بِالْغُدُوِّ وَالْآصَالِ.",
+    "translation": "O Allah, bless our lord and master Muhammad by morning and by the evening.",
+    "sort_order": 33
   },
   {
     "id": 34,
     "chapter_id": 2,
+    "section_label": "Part 2 — The Cosmic Count",
+    "title_en": "The Blessing of the Cosmic Count",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ الرِّمَالِ.",
+    "translation": "O Allah, bless our lord and master Muhammad as many times as there are grains of sand.",
+    "sort_order": 34
+  },
+  {
+    "id": 35,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Fullness of Creation",
+    "title_en": "The Blessing of the Fullness of Creation",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ النِّسَاءِ وَالرِّجَالِ.",
+    "translation": "O Allah, bless our lord and master Muhammad as many times as there are men and women.",
+    "sort_order": 35
+  },
+  {
+    "id": 36,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Fullness of Creation",
+    "title_en": "The Blessing of the Fullness of Creation",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ رِضَاءَ نَفْسِكَ.",
+    "translation": "O Allah, bless our lord and master Muhammad as much as pleases You.",
+    "sort_order": 36
+  },
+  {
+    "id": 37,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Fullness of Creation",
+    "title_en": "The Blessing of the Fullness of Creation",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ مِدَادَ كَلِمَاتِكَ.",
+    "translation": "O Allah, bless our lord and master Muhammad as much as the ink of Your words.",
+    "sort_order": 37
+  },
+  {
+    "id": 38,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Fullness of Creation",
+    "title_en": "The Blessing of the Fullness of Creation",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ مِلْءَ سَمَاوَاتِكَ وَأَرْضِكَ.",
+    "translation": "O Allah, bless our lord and master Muhammad to the fullness of Your heavens and Your earth.",
+    "sort_order": 38
+  },
+  {
+    "id": 39,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Fullness of Creation",
+    "title_en": "The Blessing of the Fullness of Creation",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ زِنَةَ عَرْشِكَ.",
+    "translation": "O Allah, bless our lord and master Muhammad in the decoration of Your Throne.",
+    "sort_order": 39
+  },
+  {
+    "id": 40,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Fullness of Creation",
+    "title_en": "The Blessing of the Fullness of Creation",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ عَدَدَ مَخْلُوقَاتِكَ.",
+    "translation": "O Allah, bless our lord and master Muhammad as many times as there are created beings.",
+    "sort_order": 40
+  },
+  {
+    "id": 41,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Fullness of Creation",
+    "title_en": "The Blessing of the Fullness of Creation",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ أَفْضَلَ صَلَوَاتِكَ.",
+    "translation": "O Allah, bless our lord and master Muhammad with the very best of Your blessings.",
+    "sort_order": 41
+  },
+  {
+    "id": 42,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Prophet of Mercy",
+    "title_en": "The Blessing on the Prophet of Mercy",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى نَبِيِّ الرَّحْمَةِ.",
+    "translation": "O Allah, bless the Prophet of Mercy.",
+    "sort_order": 42
+  },
+  {
+    "id": 43,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Intercessor",
+    "title_en": "The Blessing on the Intercessor of the Nation",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى شَفِيعِ الْأُمَّةِ.",
+    "translation": "O Allah, bless the Intercessor of his nation.",
+    "sort_order": 43
+  },
+  {
+    "id": 44,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Remover of Grief",
+    "title_en": "The Blessing on the Remover of Grief",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى كَاشِفِ الْغُمَّةِ.",
+    "translation": "O Allah, bless the Remover of grief.",
+    "sort_order": 44
+  },
+  {
+    "id": 45,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Clarifier of Darkness",
+    "title_en": "The Blessing on the Clarifier of Darkness",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مُجْلِي الظُّلْمَةِ.",
+    "translation": "O Allah, bless the Clarifier of darkness.",
+    "sort_order": 45
+  },
+  {
+    "id": 46,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Master of Happiness",
+    "title_en": "The Blessing on the Master of Happiness",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مُولِي التَّعْمَةِ.",
+    "translation": "O Allah, bless the Master of Happiness.",
+    "sort_order": 46
+  },
+  {
+    "id": 47,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Granter of Mercy",
+    "title_en": "The Blessing on the Granter of Mercy",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مُؤْتِي الرَّحْمَةِ.",
+    "translation": "O Allah, bless the Granter of mercy.",
+    "sort_order": 47
+  },
+  {
+    "id": 48,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Owner of the Sacred Pool",
+    "title_en": "The Blessing on the Owner of the Sacred Pool",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْحَوْضِ الْمَوْرُودِ.",
+    "translation": "O Allah, bless the Owner of the Sacred Pool.",
+    "sort_order": 48
+  },
+  {
+    "id": 49,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Most Praised Station",
+    "title_en": "The Blessing on the Owner of the Most Praised Station",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْمَقَامِ الْمَحْمُودِ.",
+    "translation": "O Allah, bless the Owner of the Most Praised Station.",
+    "sort_order": 49
+  },
+  {
+    "id": 50,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Owner of the Flag",
+    "title_en": "The Blessing on the Owner of the Flag",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ اللِّوَاءِ الْمَعْقُودِ.",
+    "translation": "O Allah, bless the Owner of the Flag.",
+    "sort_order": 50
+  },
+  {
+    "id": 51,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Site of Witnessing",
+    "title_en": "The Blessing on the Owner of the Site of Witnessing",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْمَكَانِ الْمَشْهُودِ.",
+    "translation": "O Allah, bless the Owner of the site of Witnessing.",
+    "sort_order": 51
+  },
+  {
+    "id": 52,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Noble and Generous",
+    "title_en": "The Blessing on the One Dressed in Nobility",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الْمَوْصُوفِ بِالْكَرَمِ وَالْجُودِ.",
+    "translation": "O Allah, bless the One dressed in nobility and generosity.",
+    "sort_order": 52
+  },
+  {
+    "id": 53,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Called in Heaven and Earth",
+    "title_en": "The Blessing on the One Called in Heaven and Earth",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ هُوَ فِي السَّمَاءِ سَيِّدُنَا مَحْمُودٌ، وَفِي الْأَرْضِ سَيِّدُنَا مُحَمَّدٌ.",
+    "translation": "O Allah, bless the One called Mahmud in the Heaven and Muhammad on the earth.",
+    "sort_order": 53
+  },
+  {
+    "id": 54,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Signs of the Prophet",
+    "title_en": "The Blessing on the Signs and Marks of the Prophet",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الشَّامَةِ.",
+    "translation": "O Allah, bless the Possessor of the mole.",
+    "sort_order": 54
+  },
+  {
+    "id": 55,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Signs of the Prophet",
+    "title_en": "The Blessing on the Signs and Marks of the Prophet",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْعَلَامَةِ.",
+    "translation": "O Allah, bless the Possessor of the distinguishing mark.",
+    "sort_order": 55
+  },
+  {
+    "id": 56,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Signs of the Prophet",
+    "title_en": "The Blessing on the Signs and Marks of the Prophet",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الْمَوْصُوفِ بِالْكَرَامَةِ.",
+    "translation": "O Allah, bless the One dressed in miracles.",
+    "sort_order": 56
+  },
+  {
+    "id": 57,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Signs of the Prophet",
+    "title_en": "The Blessing on the Signs and Marks of the Prophet",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الْمَخْصُوصِ بِالزَّعَامَةِ.",
+    "translation": "O Allah, bless the One with special leadership.",
+    "sort_order": 57
+  },
+  {
+    "id": 58,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Signs of the Prophet",
+    "title_en": "The Blessing on the Signs and Marks of the Prophet",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ كَانَ تُظِلُّهُ الْغَمَامَةُ.",
+    "translation": "O Allah, bless the One shaded by the clouds.",
+    "sort_order": 58
+  },
+  {
+    "id": 59,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Signs of the Prophet",
+    "title_en": "The Blessing on the Signs and Marks of the Prophet",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ كَانَ يَرَى مَنْ خَلْفَهُ كَمَا يَرَى مَنْ أَمَامَهُ.",
+    "translation": "O Allah, bless the One who can see equally from behind him as before him.",
+    "sort_order": 59
+  },
+  {
+    "id": 60,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Intercession Accepted",
+    "title_en": "The Blessing on the Accepted Intercession",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الشَّفِيعِ الْمُشَفَّعِ يَوْمَ الْقِيَامَةِ.",
+    "translation": "O Allah, bless the One whose intercession is accepted on the Day of Resurrection.",
+    "sort_order": 60
+  },
+  {
+    "id": 61,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Possessor of Humility",
+    "title_en": "The Blessing on the Possessor of Humility",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الضَّرَاعَةِ.",
+    "translation": "O Allah, bless the Possessor of humility.",
+    "sort_order": 61
+  },
+  {
+    "id": 62,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Possessor of Intercession",
+    "title_en": "The Blessing on the Possessor of Intercession",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الشَّفَاعَةِ.",
+    "translation": "O Allah, bless the Possessor of Intercession.",
+    "sort_order": 62
+  },
+  {
+    "id": 63,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Closest Access",
+    "title_en": "The Blessing on the Possessor of the Closest Access",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْوَسِيلَةِ.",
+    "translation": "O Allah, bless the Possessor of the Closest Access.",
+    "sort_order": 63
+  },
+  {
+    "id": 64,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Possessor of Pre-Eminence",
+    "title_en": "The Blessing on the Possessor of Pre-Eminence",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْفَضِيلَةِ.",
+    "translation": "O Allah, bless the Possessor of Pre-eminence.",
+    "sort_order": 64
+  },
+  {
+    "id": 65,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Lofty Rank",
+    "title_en": "The Blessing on the Possessor of the Lofty Rank",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الدَّرَجَةِ الرَّفِيعَةِ.",
+    "translation": "O Allah, bless the Possessor of the Lofty Rank.",
+    "sort_order": 65
+  },
+  {
+    "id": 66,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Stalwart Staff",
+    "title_en": "The Blessing on the Owner of the Stalwart Staff",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْهِرَاوَةِ.",
+    "translation": "O Allah, bless the Owner of the stalwart staff.",
+    "sort_order": 66
+  },
+  {
+    "id": 67,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Sandals",
+    "title_en": "The Blessing on the Owner of the Sandals",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ النَّعْلَيْنِ.",
+    "translation": "O Allah, bless the Owner of the sandals.",
+    "sort_order": 67
+  },
+  {
+    "id": 68,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Sound Argument",
+    "title_en": "The Blessing on the Possessor of Sound Argument",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْحُجَّةِ.",
+    "translation": "O Allah, bless the Possessor of sound argument.",
+    "sort_order": 68
+  },
+  {
+    "id": 69,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Convincing Reason",
+    "title_en": "The Blessing on the Possessor of Convincing Reason",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْبُرْهَانِ.",
+    "translation": "O Allah, bless the Possessor of convincing reason.",
+    "sort_order": 69
+  },
+  {
+    "id": 70,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Authority",
+    "title_en": "The Blessing on the Possessor of Authority",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ السُّلْطَانِ.",
+    "translation": "O Allah, bless the Possessor of authority.",
+    "sort_order": 70
+  },
+  {
+    "id": 71,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Turban",
+    "title_en": "The Blessing on the Owner of the Turban",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ التَّاجِ.",
+    "translation": "O Allah, bless the Owner of the turban.",
+    "sort_order": 71
+  },
+  {
+    "id": 72,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Night Journey",
+    "title_en": "The Blessing on the Master of the Night Journey",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْمِعْرَاجِ.",
+    "translation": "O Allah, bless the Master of the night journey.",
+    "sort_order": 72
+  },
+  {
+    "id": 73,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Sceptre",
+    "title_en": "The Blessing on the Owner of the Sceptre",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْقَضِيبِ.",
+    "translation": "O Allah, bless the Owner of the sceptre.",
+    "sort_order": 73
+  },
+  {
+    "id": 74,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Noble Rider",
+    "title_en": "The Blessing on the Noble Rider",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى رَاكِبِ النَّجِيبِ.",
+    "translation": "O Allah, bless the Noble Rider.",
+    "sort_order": 74
+  },
+  {
+    "id": 75,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Rider of Buraq",
+    "title_en": "The Blessing on the Rider of the Buraq",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى رَاكِبِ الْبُرَاقِ.",
+    "translation": "O Allah, bless the Rider of Buraq.",
+    "sort_order": 75
+  },
+  {
+    "id": 76,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Seven Heavens",
+    "title_en": "The Blessing on the One Who Traversed the Seven Heavens",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مُخْتَرِقِ السَّبْعِ الطِّبَاقِ.",
+    "translation": "O Allah, bless the One who traversed the seven heavens.",
+    "sort_order": 76
+  },
+  {
+    "id": 77,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Intercession for All",
+    "title_en": "The Blessing on the Intercession for All Creatures",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الشَّفِيعِ فِي جَمِيعِ الْأَنَامِ.",
+    "translation": "O Allah, bless the Intercession for all creatures.",
+    "sort_order": 77
+  },
+  {
+    "id": 78,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Glorifying Food",
+    "title_en": "The Blessing on the One for Whom Food Glorified Allah",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ سَبَّحَ فِي كَفِّهِ الطَّعَامُ.",
+    "translation": "O Allah, bless the One for who held food in his hand which glorified Allah.",
+    "sort_order": 78
+  },
+  {
+    "id": 79,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Weeping Palm Trunk",
+    "title_en": "The Blessing on the One for Whom the Palm Trunk Wept",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ بَكَى إِلَيْهِ الْجِذْعُ وَحَنَّ لِفِرَاقِهِ.",
+    "translation": "O Allah, bless the One for whom a palm trunk wept and sighed at its separation from him.",
+    "sort_order": 79
+  },
+  {
+    "id": 80,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Birds of the Desert",
+    "title_en": "The Blessing on the One Whose Mediation Was Sought by Birds",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ تَوَسَّلَ بِهِ طَيْرُ الْفَلَاةِ.",
+    "translation": "O Allah, bless the One whose mediation was sought by the birds of the desert.",
+    "sort_order": 80
+  },
+  {
+    "id": 81,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Glorifying Stones",
+    "title_en": "The Blessing on the One Whose Hand Held Glorifying Stones",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ سَبَّحَتْ فِي كَفِّهِ الْحَصَاةُ.",
+    "translation": "O Allah, bless the One who held stones in his hand which glorified Allah.",
+    "sort_order": 81
+  },
+  {
+    "id": 82,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Gazelle's Request",
+    "title_en": "The Blessing on the One Whose Intercession Was Sought by the Gazelle",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ تَشَفَّعَ إِلَيْهِ الظَّبْيُ بِأَفْصَحِ كَلَامٍ.",
+    "translation": "O Allah, bless the One for whose intercession was sought by the gazelles and whose request was made in human speech.",
+    "sort_order": 82
+  },
+  {
+    "id": 83,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Speaking Lizard",
+    "title_en": "The Blessing on the One to Whom the Lizard Spoke",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ كَلَّمَهُ الضَّبُّ فِي مَجْلِسِهِ مَعَ أَصْحَابِهِ الْأَعْلَامِ.",
+    "translation": "O Allah, bless the One to whom a lizard spoke at an open gathering of the most learned Companions.",
+    "sort_order": 83
+  },
+  {
+    "id": 84,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Bearer of Glad Tidings",
+    "title_en": "The Blessing on the Bearer of Glad Tidings and the Warner",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الْبَشِيرِ النَّذِيرِ.",
+    "translation": "O Allah, bless the Bearer of glad tidings and the Warner.",
+    "sort_order": 84
+  },
+  {
+    "id": 85,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Brilliant Lamp",
+    "title_en": "The Blessing on the Brilliant Lamp",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى السِّرَاجِ الْمُنِيرِ.",
+    "translation": "O Allah, bless the Brilliant Lamp.",
+    "sort_order": 85
+  },
+  {
+    "id": 86,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Complaining Camel",
+    "title_en": "The Blessing on the One to Whom the Camel Complained",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ شَكَا إِلَيْهِ الْبَعِيرُ.",
+    "translation": "O Allah, bless the One to whom a camel made its complaint.",
+    "sort_order": 86
+  },
+  {
+    "id": 87,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Springing Water",
+    "title_en": "The Blessing on the One from Whose Fingers Water Sprang",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ تَفَجَّرَ مِنْ بَيْنِ أَصَابِعِهِ الْمَاءُ النَّمِيرُ.",
+    "translation": "O Allah, bless the One for whom sparking water burst forth from his fingertips.",
+    "sort_order": 87
+  },
+  {
+    "id": 88,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Pure and Purifier",
+    "title_en": "The Blessing on the Pure and Purifier",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الطَّاهِرِ الْمُطَهَّرِ.",
+    "translation": "O Allah, bless the Pure one, the Purifier.",
+    "sort_order": 88
+  },
+  {
+    "id": 89,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Light of Lights",
+    "title_en": "The Blessing on the Light of Lights",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى نُورِ الْأَنْوَارِ.",
+    "translation": "O Allah, bless the Lights of Lights.",
+    "sort_order": 89
+  },
+  {
+    "id": 90,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Splitting of the Moon",
+    "title_en": "The Blessing on the One for Whom the Moon Split",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنِ انْشَقَّ لَهُ الْقَمَرُ.",
+    "translation": "O Allah, bless the One for whom the moon was split open.",
+    "sort_order": 90
+  },
+  {
+    "id": 91,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Good and Doer of Good",
+    "title_en": "The Blessing on the Good and Doer of Good",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الطَّيِّبِ الْمُطَيَّبِ.",
+    "translation": "O Allah, bless the One who was good and did good.",
+    "sort_order": 91
+  },
+  {
+    "id": 92,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Messenger Close to Allah",
+    "title_en": "The Blessing on the Messenger Close to Allah",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الرَّسُولِ الْمُقَرَّبِ.",
+    "translation": "O Allah, bless the Messenger close to Allah.",
+    "sort_order": 92
+  },
+  {
+    "id": 93,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Breaking Dawn",
+    "title_en": "The Blessing on the Breaking Dawn",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الْفَجْرِ السَّاطِعِ.",
+    "translation": "O Allah, bless the Breaking Dawn.",
+    "sort_order": 93
+  },
+  {
+    "id": 94,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Shining Star",
+    "title_en": "The Blessing on the Shining Star",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى النَّجْمِ الثَّاقِبِ.",
+    "translation": "O Allah, bless the Shining Star.",
+    "sort_order": 94
+  },
+  {
+    "id": 95,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Trusty Handhold",
+    "title_en": "The Blessing on the Trusty Handhold",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الْعُرْوَةِ الْوُثْقَى.",
+    "translation": "O Allah, bless the Trusty Handhold.",
+    "sort_order": 95
+  },
+  {
+    "id": 96,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Warner of the Earth",
+    "title_en": "The Blessing on the Warner of the Folk of the Earth",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى نَذِيرِ أَهْلِ الْأَرْضِ.",
+    "translation": "O Allah, bless the Warner of the folk of the earth.",
+    "sort_order": 96
+  },
+  {
+    "id": 97,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Day of Petition",
+    "title_en": "The Blessing on the Intercessor of the Day of Petition",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الشَّفِيعِ يَوْمَ الْعَرْضِ.",
+    "translation": "O Allah, bless the Intercessor of the Day of Petition.",
+    "sort_order": 97
+  },
+  {
+    "id": 98,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Sacred Pool",
+    "title_en": "The Blessing on the One Who Will Give Drink from the Pool",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى السَّاقِي لِلنَّاسِ مِنَ الْحَوْضِ.",
+    "translation": "O Allah, bless the One who will give people to drink from the Sacred Pool.",
+    "sort_order": 98
+  },
+  {
+    "id": 99,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Flag of Praise",
+    "title_en": "The Blessing on the Owner of the Flag of Praise",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ لِوَاءِ الْحَمْدِ.",
+    "translation": "O Allah, bless the Owner of the Flag of praise.",
+    "sort_order": 99
+  },
+  {
+    "id": 100,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Ready for Service",
+    "title_en": "The Blessing on the One Ever Ready for Service",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الْمُشَمِّرِ عَنْ سَاعِدِ الْجِدِّ.",
+    "translation": "O Allah, bless the One who was ever ready for Your service.",
+    "sort_order": 100
+  },
+  {
+    "id": 101,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Utmost Striving",
+    "title_en": "The Blessing on the One Who Strove His Utmost",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الْمُسْتَعْمِلِ فِي مَرْضَاتِكَ غَيَايَةَ الْجُهْدِ.",
+    "translation": "O Allah, bless the One who strove his utmost for Your Pleasure.",
+    "sort_order": 101
+  },
+  {
+    "id": 102,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Seal",
+    "title_en": "The Blessing on the Prophet, the Seal",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى النَّبِيِّ الْخَاتِمِ.",
+    "translation": "O Allah, bless the Prophet, the Seal.",
+    "sort_order": 102
+  },
+  {
+    "id": 103,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Seal",
+    "title_en": "The Blessing on the Messenger, the Seal",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الرَّسُولِ الْخَاتِمِ.",
+    "translation": "O Allah, bless Your Messenger, the Seal.",
+    "sort_order": 103
+  },
+  {
+    "id": 104,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Chosen and Upright",
+    "title_en": "The Blessing on the Chosen and Upright",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الْمُصْطَفَى الْقَائِمِ.",
+    "translation": "O Allah, bless the Chosen one the Upright one.",
+    "sort_order": 104
+  },
+  {
+    "id": 105,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Father of Qasim",
+    "title_en": "The Blessing on the Messenger, Father of Qasim",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى رَسُولِكَ سَيِّدِنَا أَبِي الْقَاسِمِ.",
+    "translation": "O Allah, bless the Messenger, father of Qasim.",
+    "sort_order": 105
+  },
+  {
+    "id": 106,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Signs",
+    "title_en": "The Blessing on the Possessor of Signs",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْآيَاتِ.",
+    "translation": "O Allah, bless the Possessor of signs.",
+    "sort_order": 106
+  },
+  {
+    "id": 107,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Portents",
+    "title_en": "The Blessing on the Possessor of Portents",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الدَّلَالَاتِ.",
+    "translation": "O Allah, bless the Possessor of portents.",
+    "sort_order": 107
+  },
+  {
+    "id": 108,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Indicators",
+    "title_en": "The Blessing on the Possessor of Indicators",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْإِشَارَاتِ.",
+    "translation": "O Allah, bless the Possessor of indicators.",
+    "sort_order": 108
+  },
+  {
+    "id": 109,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Miracles",
+    "title_en": "The Blessing on the Possessor of Miracles",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْكَرَامَاتِ.",
+    "translation": "O Allah, bless the Possessor of miracles.",
+    "sort_order": 109
+  },
+  {
+    "id": 110,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Marks",
+    "title_en": "The Blessing on the Possessor of Marks",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْعَلَامَاتِ.",
+    "translation": "O Allah, bless the Possessor of marks.",
+    "sort_order": 110
+  },
+  {
+    "id": 111,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Proofs",
+    "title_en": "The Blessing on the Possessor of Proofs",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْبَيِّنَاتِ.",
+    "translation": "O Allah, bless the Possessor of proofs.",
+    "sort_order": 111
+  },
+  {
+    "id": 112,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Marvels",
+    "title_en": "The Blessing on the Possessor of Marvels",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ الْمُعْجِزَاتِ.",
+    "translation": "O Allah, bless the Possessor of marvels.",
+    "sort_order": 112
+  },
+  {
+    "id": 113,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Wondrous Events",
+    "title_en": "The Blessing on the Possessor of Wondrous Events",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى صَاحِبِ خَوَارِقِ الْعَادَاتِ.",
+    "translation": "O Allah, bless the Possessor of wondrous events.",
+    "sort_order": 113
+  },
+  {
+    "id": 114,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Greeting Rocks",
+    "title_en": "The Blessing on the One Greeted by Rocks",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ سَلَّمَتْ عَلَيْهِ الْأَحْجَارُ.",
+    "translation": "O Allah, bless the One who was greeted by rocks.",
+    "sort_order": 114
+  },
+  {
+    "id": 115,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Prostrating Trees",
+    "title_en": "The Blessing on the One Before Whom Trees Prostrated",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ سَجَدَتْ بَيْنَ يَدَيْهِ الْأَشْجَارُ.",
+    "translation": "O Allah, bless the One before whom trees prostrated.",
+    "sort_order": 115
+  },
+  {
+    "id": 116,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Blossoming Light",
+    "title_en": "The Blessing on the One from Whose Light Blossom Unfolds",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ تَفَتَّقَتْ مِنْ نُورِهِ الْأَزْهَارُ.",
+    "translation": "O Allah, bless the One from whose light blossom unfolds.",
+    "sort_order": 116
+  },
+  {
+    "id": 117,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Ripening Fruit",
+    "title_en": "The Blessing on the One from Whose Blessings Fruit Ripens",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ طَابَتْ بِبَرَكَتِهِ الثِّمَارُ.",
+    "translation": "O Allah, bless the One from whose blessings fruit ripens.",
+    "sort_order": 117
+  },
+  {
+    "id": 118,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Greening Trees",
+    "title_en": "The Blessing on the One from Whose Ablution Water Trees Grew Green",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنِ اخْضَرَّتْ مِنْ بَقِيَّةِ وَضُوئِهِ الْأَشْجَارُ.",
+    "translation": "O Allah, bless the One from whose leftover ablution water trees become green.",
+    "sort_order": 118
+  },
+  {
+    "id": 119,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Engulfing Light",
+    "title_en": "The Blessing on the One Whose Light Engulfs All Lights",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ فَاضَتْ مِنْ نُورِهِ جَمِيعُ الْأَنْوَارِ.",
+    "translation": "O Allah, bless the One whose light engulfs all other lights.",
+    "sort_order": 119
+  },
+  {
+    "id": 120,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Lightening of Loads",
+    "title_en": "The Blessing on the One Whose Salawat Lightens Loads",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ بِالصَّلَاةِ عَلَيْهِ تُحَطُّ الْأَوْزَارُ.",
+    "translation": "O Allah, bless the One, the request for blessings upon whom lightens our every load.",
+    "sort_order": 120
+  },
+  {
+    "id": 121,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Ranks of the Righteous",
+    "title_en": "The Blessing on the One Whose Salawat Attains the Ranks of the Righteous",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ بِالصَّلَاةِ عَلَيْهِ تُنَالُ مَنَازِلُ الْأَبْرَارِ.",
+    "translation": "O Allah, bless the One, the request for blessings upon whom attains the ranks of the righteous.",
+    "sort_order": 121
+  },
+  {
+    "id": 122,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Mercy on Young and Old",
+    "title_en": "The Blessing on the One Whose Salawat Grants Mercy to Young and Old",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ بِالصَّلَاةِ عَلَيْهِ يُرْحَمُ الْكِبَارُ وَالصِّغَارُ.",
+    "translation": "O Allah, bless the One, the request for blessings upon whom grants mercy to young and old.",
+    "sort_order": 122
+  },
+  {
+    "id": 123,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Mercy of the Two Abodes",
+    "title_en": "The Blessing for the Two Abodes",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ بِالصَّلَاةِ عَلَيْهِ نَتَنَعَّمُ فِي هَذِهِ الدَّارِ وَفِي تِلْكَ الدَّارِ.",
+    "translation": "O Allah, bless the One, the request for blessings upon whom brings favour to this house and that house.",
+    "sort_order": 123
+  },
+  {
+    "id": 124,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Mercy of the Almighty",
+    "title_en": "The Blessing on the One Whose Salawat Brings the Mercy of the Almighty",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ بِالصَّلَاةِ عَلَيْهِ تُنَالُ رَحْمَةُ الْعَزِيزِ الْغَفَّارِ.",
+    "translation": "O Allah, bless the One, the request for blessings upon whom brings mercy from the Almighty, the Forgiving.",
+    "sort_order": 124
+  },
+  {
+    "id": 125,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Victorious",
+    "title_en": "The Blessing on the Victorious, the Confirmer",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الْمَنْصُورِ الْمُؤَيَّدِ.",
+    "translation": "O Allah, bless the Victorious one, the Confirmer.",
+    "sort_order": 125
+  },
+  {
+    "id": 126,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Chosen and Extolled",
+    "title_en": "The Blessing on the Chosen, the Extolled",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى الْمُخْتَارِ الْمُمَجَّدِ.",
+    "translation": "O Allah, bless the Chosen one, the Extolled.",
+    "sort_order": 126
+  },
+  {
+    "id": 127,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Master and Patron",
+    "title_en": "The Blessing on Our Master and Patron Muhammad",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا وَمَوْلَانَا مُحَمَّدٍ.",
+    "translation": "O Allah, bless our Master and our Patron Muhammad.",
+    "sort_order": 127
+  },
+  {
+    "id": 128,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Wild Creatures",
+    "title_en": "The Blessing on the One Whom Wild Creatures Clung To",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى مَنْ كَانَ إِذَا مَشَى فِي الْبَرِّ الْأَقْفَرِ تَعَلَّقَتِ الْوُحُوشُ بِأَذْيَالِهِ.",
+    "translation": "O Allah, bless the One when he walked in the desert wild creatures would cling to the hem of his cloak.",
+    "sort_order": 128
+  },
+  {
+    "id": 129,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Closing Salawat",
+    "title_en": "The Closing Salawat of Part 2",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَيْهِ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلِّمْ تَسْلِيمًا كَثِيرًا، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.",
+    "translation": "O Allah, bless and grant abundant peace to him and his family and Companions, and praise be to Allah, Lord of all the worlds.",
+    "sort_order": 129
+  },
+  {
+    "id": 130,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Second Quarter",
+    "title_en": "The Beginning of the Second Quarter",
+    "arabic_text": "الْحَمْدُ لِلَّهِ عَلَى حِلْمِهِ بَعْدَ عِلْمِهِ، وَعَلَى عَفْوِهِ بَعْدَ قُدْرَتِهِ.",
+    "translation": "Praise be to Allah for His forbearance in spite of His knowledge and His clemency in spite of His power.",
+    "sort_order": 130
+  },
+  {
+    "id": 131,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Second Quarter",
+    "title_en": "The Beginning of the Second Quarter",
+    "arabic_text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْفَقْرِ إِلَّا إِلَيْكَ، وَمِنَ الذُّلِّ إِلَّا لَكَ، وَمِنَ الْخَوْفِ إِلَّا مِنْكَ، وَأَعُوذُ بِكَ أَنْ أَقُولَ زُورًا، أَوْ أَغْشَى فُجُورًا، أَوْ أَكُونَ بِكَ مَغْرُورًا، وَأَعُوذُ بِكَ مِنْ شَمَاتَةِ الْأَعْدَاءِ، وَعُضَالِ الدَّاءِ، وَخَيْبَةِ الرَّجَاءِ، وَزَوَالِ النِّعْمَةِ، وَفُجَاءَةِ النِّقْمَةِ.",
+    "translation": "O Allah, I seek refuge in You from all thought which is not directed towards You. And from all humility which is not for You and from all fear which is not fear of You. And I seek refuge in You from telling lies. Or from being dishonest and immoral. Or that I be proud in front of You. And I seek refuge in You from gloating over my enemies, from disease, malady and despair, from the waning of favour and from sudden catastrophes.",
+    "sort_order": 131
+  },
+  {
+    "id": 132,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Reward of the Prophet",
+    "title_en": "The Prayer for the Prophet's Reward (3x)",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَسَلِّمْ عَلَيْهِ، وَاجْزِهِ عَنَّا مَا هُوَ أَهْلُهُ حَبِيبُكَ (3)",
+    "translation": "O Allah, bless our master Muhammad and grant him peace and reward him as much as he deserves, and he is Your Beloved. (three times)",
+    "sort_order": 132
+  },
+  {
+    "id": 133,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Reward of Abraham",
+    "title_en": "The Prayer for Abraham's Reward (3x)",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا إِبْرَاهِيمَ وَسَلِّمْ عَلَيْهِ، وَاجْزِهِ عَنَّا مَا هُوَ أَهْلُهُ خَلِيلُكَ (3)",
+    "translation": "O Allah, bless our master Abraham and grant him peace and reward him as much as he deserves and he is Your Friend. (three times)",
+    "sort_order": 133
+  },
+  {
+    "id": 134,
+    "chapter_id": 2,
     "section_label": "Part 2 — The Measured Salawat",
     "title_en": "The Salawat by the Measure of Creation",
-    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ كَمَا صَلَّيْتَ وَرَحِمْتَ وَبَارَكْتَ عَلَى سَيِّدِنَا إِبْرَاهِيمَ وَعَلَى آلِ سَيِّدِنَا إِبْرَاهِيمَ فِي الْعَالَمِينَ إِنَّكَ حَمِيدٌ مَجِيدٌ، عَدَدَ خَلْقِكَ وَرِضَاءَ نَفْسِكَ وَزِنَةَ عَرْشِكَ وَمِدَادَ كَلِمَاتِكَ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَنْ صَلَّى عَلَيْهِ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَنْ لَمْ يُصَلِّ عَلَيْهِ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَا صُلِّيَ عَلَيْهِ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مَحَمَّدٍ أَضْعَافَ مَا صُلِّيَ عَلَيْهِ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ كَمَا هُوَ أَهْلُهُ. اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ كَمَا تُحِبُّ وَتَرْضَاهُ لَهُ.",
-    "translation": "O Allah bless our master Muhammad and the family of our master Muhammad just as You blessed and were merciful to and blessed our master Abraham in all the worlds, for You are the Praiseworthy, the Mighty. As much as all of Your creation, to the extent of Your Pleasure in the decoration of Your throne and in the ink of Your words. O Allah, bless our master Muhammad as many times as those who have asked for blessings upon him. O Allah, bless our master Muhammad as many times as those who have not asked for blessings upon him. O Allah, bless our master Muhammad as many times as he has been blessed. O Allah, bless our Master Muhammad, multiplied by all the blessings sent upon him. O Allah, bless our master Muhammad just as he deserves. O Allah, bless our master Muhammad just as You love and You desire for him.",
-    "sort_order": 24
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ كَمَا صَلَّيْتَ وَرَحِمْتَ وَبَارَكْتَ عَلَى سَيِّدِنَا إِبْرَاهِيمَ وَعَلَى آلِ سَيِّدِنَا إِبْرَاهِيمَ فِي الْعَالَمِينَ إِنَّكَ حَمِيدٌ مَجِيدٌ، عَدَدَ خَلْقِكَ وَرِضَاءَ نَفْسِكَ وَزِنَةَ عَرْشِكَ وَمِدَادَ كَلِمَاتِكَ.",
+    "translation": "O Allah bless our master Muhammad and the family of our master Muhammad just as You blessed and were merciful to and blessed our master Abraham in all the worlds, for You are the Praiseworthy, the Mighty. As much as all of Your creation, to the extent of Your Pleasure in the decoration of Your throne and in the ink of Your words.",
+    "sort_order": 134
+  },
+  {
+    "id": 135,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Measured Salawat",
+    "title_en": "The Salawat by the Measure of Creation",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَنْ صَلَّى عَلَيْهِ.",
+    "translation": "O Allah, bless our master Muhammad as many times as those who have asked for blessings upon him.",
+    "sort_order": 135
+  },
+  {
+    "id": 136,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Measured Salawat",
+    "title_en": "The Salawat by the Measure of Creation",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَنْ لَمْ يُصَلِّ عَلَيْهِ.",
+    "translation": "O Allah, bless our master Muhammad as many times as those who have not asked for blessings upon him.",
+    "sort_order": 136
+  },
+  {
+    "id": 137,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Measured Salawat",
+    "title_en": "The Salawat by the Measure of Creation",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَا صُلِّيَ عَلَيْهِ.",
+    "translation": "O Allah, bless our master Muhammad as many times as he has been blessed.",
+    "sort_order": 137
+  },
+  {
+    "id": 138,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Measured Salawat",
+    "title_en": "The Salawat by the Measure of Creation",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ أَضْعَافَ مَا صُلِّيَ عَلَيْهِ.",
+    "translation": "O Allah, bless our Master Muhammad, multiplied by all the blessings sent upon him.",
+    "sort_order": 138
+  },
+  {
+    "id": 139,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Deserving Salawat",
+    "title_en": "The Salawat as He Deserves",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ كَمَا هُوَ أَهْلُهُ.",
+    "translation": "O Allah, bless our master Muhammad just as he deserves.",
+    "sort_order": 139
+  },
+  {
+    "id": 140,
+    "chapter_id": 2,
+    "section_label": "Part 2 — The Pleasing Salawat",
+    "title_en": "The Salawat Just as You Like",
+    "arabic_text": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ كَمَا تُحِبُّ وَتَرْضَى لَهُ.",
+    "translation": "O Allah, bless our master Muhammad just as You love and You desire for him.",
+    "sort_order": 140
   }
-]
+    ]
